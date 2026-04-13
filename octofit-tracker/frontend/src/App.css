@@ -1,0 +1,98 @@
+
+.App {
+  min-height: 100vh;
+  text-align: center;
+  background: linear-gradient(135deg, #f9f871 0%, #4f8a8b 100%);
+  color: #222b45;
+}
+
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+
+/* Navbar custom */
+.bg-octofit-nav {
+  background: linear-gradient(90deg, #4f8a8b 60%, #f9f871 100%);
+}
+
+/* Headings */
+.text-octofit-heading, .card-title {
+  color: #4f8a8b !important;
+  font-weight: 700;
+}
+
+/* Custom button */
+.btn-octofit {
+  background: #4f8a8b;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.btn-octofit:hover {
+  background: #395e5e;
+  color: #f9f871;
+}
+
+/* Table custom */
+.table-octofit {
+  background: #fffbe7;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.table-octofit-head {
+  background: #4f8a8b;
+  color: #fff;
+}
+
+/* Links */
+.App-link, .nav-link, a {
+  color: #4f8a8b;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.App-link:hover, .nav-link:hover, a:hover {
+  color: #f9f871;
+  text-decoration: underline;
+}
+
+/* Navigation */
+.navbar-brand span {
+  color: #f9f871;
+  font-size: 1.5rem;
+}
+.navbar-nav .nav-link.active {
+  color: #f9f871 !important;
+}
+
+/* General text color */
+.text-octofit {
+  color: #222b45;
+}
+
+/* Card shadow */
+.card {
+  border-radius: 1rem;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

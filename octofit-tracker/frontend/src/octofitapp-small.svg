@@ -1,0 +1,6 @@
+<!-- Octofit small logo SVG, simple and modern, left justified for React app -->
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="20" cy="20" r="20" fill="#4F8A8B"/>
+  <rect x="10" y="10" width="20" height="20" rx="6" fill="#F9F871"/>
+  <text x="20" y="27" text-anchor="middle" font-size="16" fill="#4F8A8B" font-family="Arial, Helvetica, sans-serif">O</text>
+</svg>
